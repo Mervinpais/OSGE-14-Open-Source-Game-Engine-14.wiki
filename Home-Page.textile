@@ -1,0 +1,16 @@
+Welcome to the OSGE-14-Open-Source-Game-Engine-14 wiki!
+
+You can learn how to modify the engine to whatever you want, you can;
+
+-Add new Languages
+-Edit the syntax of the code(and make your own coding language easily :D with this wiki)
+-Add cool features
+
+and more :DDD
+
+Requirements to edit the engine;
+
+-Learn basic C#
+-Learn about winforms
+
+and you will be good to go :D you can watch YouTube tutorials to help you too
