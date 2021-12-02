@@ -1,0 +1,1 @@
+NOTE: im using Visual Studio 2019 and im not sure how visual studio 2022 works with my Engine so install Visual Studio 2019 from [here](https://visualstudio.microsoft.com/vs/older-downloads/)
