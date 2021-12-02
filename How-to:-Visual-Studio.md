@@ -3,7 +3,7 @@ NOTE: im using Visual Studio 2019 and im not sure how visual studio 2022 works w
 First Install visual studio 2019 COMMUNITY Edition
 
 ![Image of Visual Studio Installer Workloads tab](https://cdn.discordapp.com/attachments/798431569911087124/915940795448705064/Web_capture_2-12-2021_162130_.jpeg)
-Select the .Net Desktop Environment(if you want the other stuff thats ok too :) but not needed for this tutorial)
+Select the .Net Desktop Development(if you want the other stuff thats ok too :) but not needed for this tutorial)
 
 Then sign in with your Microsoft account else you can only use Visual Studio for 30 days only
 
