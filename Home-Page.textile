@@ -11,6 +11,6 @@ and more :DDD
 Requirements to edit the engine;
 
 -Learn basic C#
--Learn about winforms
+-Learn about C# winforms
 
 and you will be good to go :D you can watch YouTube tutorials to help you too
